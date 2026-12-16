@@ -1,6 +1,6 @@
 # 注音
 
-配方： ℞ **`bopomofo`**
+配方：℞ **`bopomofo`**
 
 [Rime](https://rime.im) 注音輸入方案
 
@@ -8,14 +8,17 @@
 
 ## 安裝
 
-本方案依賴於
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
 
-  - [地球拼音](https://github.com/rime/rime-terra-pinyin) ℞ **`terra-pinyin`**
-  - `librime>=1.3`
+```sh
+rime install bopomofo --frontend auto
+```
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install bopomofo terra-pinyin`
+安裝後按需將方案加入方案列表並重新部署。更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
 
-授權條款：見 [LICENSE](LICENSE)
+## 授權條款
+
+見 [LICENSE](LICENSE)
 
 [1]: https://www.keyboard-layout-editor.com/##@@_c=%23bbbbbb%3B&=~%0A%60&_c=%23cccccc&t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%230000ff&fa@:0&:0&:0&:0&:0&:0&:0&:0&:0&:9%3B%3B&=!%0A1%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%85&=%2F@%0A2%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%89&_t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%23ff0000%3B&=%23%0A3%0A%0A%0A%0A%0A%0A%0A%0A%CB%87&=$%0A4%0A%0A%0A%0A%0A%0A%0A%0A%CB%8B&_t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%230000ff%3B&=%25%0A5%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%93&_t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%23ff0000%3B&=%5E%0A6%0A%0A%0A%0A%0A%0A%0A%0A%CB%8A&=%2F&%0A7%0A%0A%0A%0A%0A%0A%0A%0A%CB%99&_t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%230000ff%3B&=*%0A8%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%9A&=(%0A9%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%9E&=)%0A0%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A2&=%2F_%0A-%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A6&_c=%23bbbbbb&t=%23000000%3B&=+%0A%2F=&_w:2%3B&=Backspace%3B&@_w:1.5%3B&=Tab&_c=%23cccccc&t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%230000ff%3B&=Q%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%86&=W%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%8A&=E%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%8D&=R%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%90&=T%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%94&=Y%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%97&=U%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A7&=I%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%9B&=O%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%9F&=P%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A3&_c=%23bbbbbb&t=%23000000%3B&=%7B%0A%5B&=%7D%0A%5D&_w:1.5%3B&=%7C%0A%5C%3B&@_w:1.75%3B&=Caps%20Lock&_c=%23cccccc&t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%230000ff%3B&=A%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%87&=S%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%8B&=D%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%8E&=F%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%91&=G%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%95&=H%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%98&=J%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A8&=K%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%9C&=L%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A0&=%2F:%0A%2F%3B%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A4&_c=%23bbbbbb&t=%23000000%3B&=%22%0A'&_w:2.25%3B&=Enter%3B&@_w:2.25%3B&=Shift&_c=%23cccccc&t=%23000000%0A%0A%0A%0A%0A%0A%0A%0A%0A%230000ff%3B&=Z%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%88&=X%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%8C&=C%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%8F&=V%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%92&=B%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%96&=N%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%99&=M%0A%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A9&=%3C%0A,%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%9D&=%3E%0A.%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A1&=%3F%0A%2F%2F%0A%0A%0A%0A%0A%0A%0A%0A%E3%84%A5&_c=%23bbbbbb&t=%23000000&w:2.75%3B&=Shift%3B&@_w:1.25%3B&=Ctrl&_w:1.25%3B&=Win&_w:1.25%3B&=Alt&_c=%23cccccc&t=%23ff0000&a:7&fa@:9%3B&w:6.25%3B&=%CB%89&_c=%23bbbbbb&t=%23000000&a:4&f:3&w:1.25%3B&=Alt&_f:3&w:1.25%3B&=Win&_f:3&w:1.25%3B&=Menu&_f:3&w:1.25%3B&=Ctrl 
 
